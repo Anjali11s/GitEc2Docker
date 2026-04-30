@@ -1,7 +1,7 @@
 # a) basic flask app -> b) contanerize it ->
 #  c) automate the build (using git) ->
 #  d) deploy to cloud (AWS EC2)
-
+# adding this comment to check jenkins automation
 from flask import Flask
 app = Flask(__name__)
 
